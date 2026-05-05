@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net48</TargetFramework>
+    <LangVersion>9.0</LangVersion>
+    <Nullable>enable</Nullable>
+    <AssemblyName>DiscordStatusPlugin</AssemblyName>
+    <RootNamespace>DiscordStatusPlugin</RootNamespace>
+    <OutputType>Library</OutputType>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+    <Optimize>true</Optimize>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="EXILED" Version="8.*" ExcludeAssets="runtime" />
+    <PackageReference Include="Discord.Net" Version="3.15.3" ExcludeAssets="runtime" />
+    <PackageReference Include="Discord.Net.WebSocket" Version="3.15.3" ExcludeAssets="runtime" />
+  </ItemGroup>
+
+</Project>
